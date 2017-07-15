@@ -37,7 +37,7 @@ client.orderbook('BTCUSD').then(market => {
 ## Callback
 Here is an example of the API using a callback instead of promises.
 ```node
-client.orderbook('BTCUSD', market => {
+client.orderbook('BTCUSD', (err, market) => {
    console.log(market.book.state());
 });
 ```
