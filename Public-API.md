@@ -27,7 +27,17 @@ client.trades('BTCUSD').then(trades => {
 ## Orderbook
 Get the current state of the orderbook for a pair. Response is an Market object with the orderbook.
 ```node
-client.trades('BTCUSD').then(market => {
+client.orderbook('BTCUSD').then(market => {
+   console.log(market.book.state());
+});
+```
+
+***
+
+## Callback
+Here is an example of the API using a callback instead of promises.
+```node
+client.orderbook('BTCUSD', market => {
    console.log(market.book.state());
 });
 ```
