@@ -1,5 +1,6 @@
 When your application requires real time access to data, using the Websocket API is recommended.
 
+Websocket support is implemented for all exchanges [listed](./Exchange-Support#streaming-api-support) with a ✅ next to them.
 ## Open a Connection
 ```node
 const xchange = require('xchange-js')
@@ -19,8 +20,9 @@ client.on('close', (data) => {
 ```node
 // Called after connection is open
 client.subscribe('BTCUSD');   // returns created Market of pair
+client.subscribe('ETHBTC');   // Can subscribe to as many pairs as you want
 client.on('change', (market) => {
-   // Access updated market book
+   // Access updated market book for the pair that triggered the change
    console.log(market.book.state());
 });
 ```
