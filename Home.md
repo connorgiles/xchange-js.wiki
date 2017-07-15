@@ -1,2 +1,2 @@
 # xchange-js
-xchange-js is a node library providing a simple and consistent API to interact with various cryptocurrency exchanges. Provides support for both REST and Websocket APIs.
+A basic node library providing a simple and consistent API to interact with various cryptocurrency exchanges. Provides support for both REST and Websocket APIs.
