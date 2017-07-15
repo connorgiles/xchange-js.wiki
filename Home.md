@@ -3,8 +3,9 @@ A basic node library providing a simple and consistent API to interact with vari
 
 ## Table of Contents
 * [List of supported exchanges](./Exchange-Support)
-* [Public API Documentation](./Public-API)
-* [Account API Documentation](./Account-API)
-* [Trade API Documentation](./Trade-API)
-* [Websocket API Documentation](./Websocket-API)
-* [Orderbook Documentation](./Orderbook)
+* Documentation
+    * [Public API Documentation](./Public-API)
+    * [Account API Documentation](./Account-API)
+    * [Trade API Documentation](./Trade-API)
+    * [Websocket API Documentation](./Websocket-API)
+    * [Orderbook Documentation](./Orderbook)
