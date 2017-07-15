@@ -8,7 +8,7 @@ Symbol | Description
 ❓ | No support in place or planned (could be technical difficulty or workload)
 🚫 | No support due to exchange limitations
 
-## Exchanges (Polling API)
+## REST API Support
 Exchange | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
 [Bitfinex](https://bitfinex.com) | ✅ | 🚧 | ✅ | 
@@ -21,7 +21,7 @@ Exchange | Market Data | Trading  | Account | Notes
 [BTC-e](https://btc-e.com/) | ❓ | ❓ | ❓ | 
 [Kraken](https://kraken.com) | ❓ | ❓ | ❓ | 
 
-## Exchanges (Streaming API)
+## Streaming API Support
 Exchange | Orderbook | Trades  | Ticker | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
 [Bitfinex](https://bitfinex.com) | ✅ | ❓ | ❓ | 
