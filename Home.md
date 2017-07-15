@@ -9,3 +9,8 @@ A basic node library providing a simple and consistent API to interact with vari
     * [Trade API Documentation](./Trade-API)
     * [Websocket API Documentation](./Websocket-API)
     * [Orderbook Documentation](./Orderbook)
+
+# Installing
+```
+npm install --save xchange-js
+```
