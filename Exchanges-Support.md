@@ -15,21 +15,21 @@ Exchange | Market Data | Trading  | Account | Notes
 [Bitstamp](https://bitstamp.net) | ✅ | 🚧 | 🚧 | 
 [GDAX](https://gdax.com) | ✅ | 🚧 | 🚧 | 
 [Poloniex](https://poloniex.com) | ✅ | 🚧 | 🚧 | 
-[CEX.io](https://cex.io/) | 🚧 | 🚧 | 🚧 | 
-[Bittrex](https://bittrex.com) | 🚧 | 🚧 | 🚧 | 
-[OKCoin](https://www.okcoin.com) | 🚧 | 🚧 | 🚧 | 
-[BTC-e](https://btc-e.com/) | 🚧 | 🚧 | 🚧 | 
-[Kraken](https://kraken.com) | 🚧 | 🚧 | 🚧 | 
+[CEX.io](https://cex.io/) | ❓ | ❓ | ❓ | 
+[Bittrex](https://bittrex.com) | ❓ | ❓ | ❓ | 
+[OKCoin](https://www.okcoin.com) | ❓ | ❓ | ❓ | 
+[BTC-e](https://btc-e.com/) | ❓ | ❓ | ❓ | 
+[Kraken](https://kraken.com) | ❓ | ❓ | ❓ | 
 
 ## Exchanges (Streaming API)
 Exchange | Orderbook | Trades  | Ticker | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
-[Bitfinex](https://bitfinex.com) | ✅ | 🚧 | 🚧 | 
-[Bitstamp](https://bitstamp.net) | ✅ | 🚧 | 🚧 | 
-[GDAX](https://gdax.com) | ✅ | 🚧 | 🚧 | 
-[Poloniex](https://poloniex.com) | ✅ | 🚧 | 🚧 | 
-[CEX.io](https://cex.io/) | 🚧 | 🚧 | 🚧 | 
-[Bittrex](https://bittrex.com) | 🚧 | 🚧 | 🚧 | Not official support
-[OKCoin](https://www.okcoin.com) | 🚧 | 🚧 | 🚧 | 
-[BTC-e](https://btc-e.com/) | 🚧 | 🚧 | 🚧 | 
-[Kraken](https://kraken.com) | 🚫 | 🚫 | 🚫 | 
+[Bitfinex](https://bitfinex.com) | ✅ | ❓ | ❓ | 
+[Bitstamp](https://bitstamp.net) | ✅ | ❓ | ❓ | 
+[GDAX](https://gdax.com) | ✅ | ❓ | ❓ | 
+[Poloniex](https://poloniex.com) | ✅ | ❓ | ❓ | 
+[CEX.io](https://cex.io/) | ❓ | ❓ | ❓ | 
+[Bittrex](https://bittrex.com) | ❓ | ❓ | ❓ | Not official support
+[OKCoin](https://www.okcoin.com) | ❓ | ❓ | ❓ | 
+[BTC-e](https://btc-e.com/) | ❓ | ❓ | ❓ | 
+[Kraken](https://kraken.com) | 🚫 | 🚫 | 🚫 | No websocket support
