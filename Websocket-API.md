@@ -1,6 +1,7 @@
 When your application requires real time access to data, using the Websocket API is recommended.
 
 Websocket support is implemented for all exchanges [listed](./Exchange-Support#streaming-api-support) with a ✅ next to them.
+
 ## Open a Connection
 ```node
 const xchange = require('xchange-js')
